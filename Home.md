@@ -7,6 +7,6 @@
 
 ### 📌 Rules
 
-* [Git Flow](https://github.com/wanted-pre-onboarding-frontend-6/wanted-pre-onboard-fe-5-best-practice/wiki/%08%EA%B8%B0%EB%8A%A5%EB%AA%85%EC%84%B8%EC%84%9C)
+* [Git Flow](https://github.com/wanted-pre-onboarding-frontend-6/wanted-pre-onboard-fe-5-best-practice/wiki/Git-%EC%A0%84%EB%9E%B5)
 
 * [커밋 컨벤션 및 코딩 컨벤션](https://github.com/wanted-pre-onboarding-frontend-6/wanted-pre-onboard-fe-5-best-practice/wiki/%EC%BB%A4%EB%B0%8B-%EC%BB%A8%EB%B2%A4%EC%85%98-%EB%B0%8F-%EC%BD%94%EB%94%A9-%EC%BB%A8%EB%B2%A4%EC%85%98)
